@@ -3,6 +3,6 @@ A Stock Maintenance System efficiently manages inventory by tracking stock level
 # STOCK MAINTENANCE SYSTEM
 This project is created for academic demonstration purpose only
 Software Configuration Management using GitHub.
-Student Name: <B SOWMYA>
-Roll Number: <25B81A6654>
-Class: <CSM-A>
+Student Name: B SOWMYA
+Roll Number: 25B81A6654
+Class: CSM-A
